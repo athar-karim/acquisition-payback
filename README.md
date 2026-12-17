@@ -34,7 +34,7 @@ Acquisition cost is usually reported as one blended number, and payback is quote
 | **Checks** | Self-checks before trusting the numbers: deal count ties to setup invoices, every deal sits in exactly one status, and no deal has zero contract value. |
 | **Method** | Settings for margin, contract term and when the payback clock starts, plus how to read each result. |
 
-**Screens in the demo:** Payback Three Ways · Cost per Deal · Deal Survival · Ramp Grid · Deal by Deal · Checks · Method · About This Demo
+**Screens in the Demo:** Payback Three Ways · Cost per Deal · Deal Survival · Ramp Grid · Deal by Deal · Checks · Method · About This Demo
 
 ## How It Works
 
@@ -95,4 +95,4 @@ There is no install or build step. All data is embedded in `index.html`, so open
 | [key-person-capacity](https://github.com/athar-karim/key-person-capacity) | Key-Person Capacity Check | [Open](https://athar-karim.github.io/key-person-capacity/) |
 | [athar-karim.github.io](https://github.com/athar-karim/athar-karim.github.io) | Source for the Portfolio Site and All Live Browser Demos | [Open](https://athar-karim.github.io/) |
 
-**Full portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
+**Full Portfolio:** [athar-karim.github.io](https://athar-karim.github.io/) (26 systems) · [CV (PDF)](https://athar-karim.github.io/Athar-Karim-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/athar-karim/) · [GitHub Profile](https://github.com/athar-karim)
