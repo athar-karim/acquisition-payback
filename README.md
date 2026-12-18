@@ -36,6 +36,16 @@ Acquisition cost is usually reported as one blended number, and payback is quote
 
 **Screens in the Demo:** Payback Three Ways · Cost per Deal · Deal Survival · Ramp Grid · Deal by Deal · Checks · Method · About This Demo
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Acquisition Cost per Deal** | What it costs to win a deal, and what a deal that lasts costs, split by Marketing, Sales and Pre-Sales Engineering. |
+| **Payback Months on Contract Value** | Months for each signing year's deals to pay back their acquisition cost on contract value. |
+| **Payback Months on Delivered Revenue** | The same payback measured on revenue actually delivered, so pipeline is not counted as delivered. |
+| **Payback Against Existing Client Earnings** | Payback set against what an existing client earns. |
+| **Deal Survival by Status** | Where each signing year's deals are now: live, implementing, signed but not started, on hold or dropped. |
+
 ## How It Works
 
 ```text
